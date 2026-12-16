@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlassKart | Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="navbar glass">
+        <a href="#" class="logo">Glass<span>Kart.</span></a>
+
+        <div class="search-box">
+            <i class="fa fa-search"></i>
+            <input type="text" id="searchInput"
+                   placeholder="Search for products, brands and more...">
+        </div>
+
+        <div class="nav-actions">
+            <button class="nav-btn">
+                <i class="fa fa-user"></i>
+                <span>Login</span>
+            </button>
+            <button class="nav-btn cart-btn" id="cartButton">
+                <i class="fa fa-shopping-cart"></i>
+                <span>Cart</span>
+                <b id="cartCount">0</b>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero glass">
+            <div class="hero-content">
+                <span class="tag">THE BIG SHOPPING FESTIVAL</span>
+                <h1>Upgrade Your<br>
+                    <span>Everyday Life.</span>
+                </h1>
+                <p>Discover amazing products, exclusive deals
+                   and unbeatable prices. Shopping made beautiful.</p>
+                <a href="#products" class="shop-button">
+                    Shop Now <i class="fa fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?w=900"
+                     alt="Shopping bags and shopping products">
+            </div>
+        </section>
+
+        <section class="categories-section">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">EXPLORE COLLECTIONS</span>
+                    <h2>Shop by Category</h2>
+                </div>
+            </div>
+
+            <div class="categories glass">
+                <button class="category active" data-category="All">
+                    <i class="fa fa-border-all"></i>
+                    <span>All</span>
+                </button>
+                <button class="category" data-category="Electronics">
+                    <i class="fa fa-headphones"></i>
+                    <span>Electronics</span>
+                </button>
+                <button class="category" data-category="Fashion">
+                    <i class="fa fa-shirt"></i>
+                    <span>Fashion</span>
+                </button>
+                <button class="category" data-category="Home">
+                    <i class="fa fa-couch"></i>
+                    <span>Home</span>
+                </button>
+                <button class="category" data-category="Beauty">
+                    <i class="fa fa-spa"></i>
+                    <span>Beauty</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="products-section" id="products">
+            <div class="section-heading">
+                <div>
+                    <span class="tag">HANDPICKED FOR YOU</span>
+                    <h2>Trending Products</h2>
+                </div>
+                <span class="product-total" id="productTotal"></span>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="offer glass">
+            <div>
+                <span class="tag">LIMITED TIME OFFER</span>
+                <h2>Big Deals. Bigger Smiles.</h2>
+                <p>Find your favourites at prices you'll love.</p>
+            </div>
+            <a href="#products" class="shop-button">Explore Deals</a>
+        </section>
+    </main>
+
+    <footer>
+        <h2 class="logo">Glass<span>Kart.</span></h2>
+        <p>Beautiful shopping. Better living.</p>
+        <p>© 2026 GlassKart. Demo shopping website.</p>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <div class="cart-panel glass" id="cartPanel">
+        <div class="cart-header">
+            <h2>Your Shopping Cart</h2>
+            <button id="closeCart"><i class="fa fa-times"></i></button>
+        </div>
+        <div id="cartItems"></div>
+        <div class="cart-footer">
+            <h3>Total: <span id="cartTotal">₹0</span></h3>
+            <button class="shop-button checkout" id="checkout">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
